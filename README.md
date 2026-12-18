@@ -1,6 +1,6 @@
 # Creative Studio: From a Sentence to Exact CAD, Renders and Videos
 
-<!-- add image: ![Creative Studio hero infographic](images/hero-infographic.png) -->
+![Creative Studio hero infographic](images/hero-infographic.png)
 <!-- IMAGE: hero-infographic.png — CHALLENGE / SOLUTION / IMPACT poster for Creative Studio (prompt in infographic-prompts.md). -->
 
 *Type "a toy space rocket on its launch pad" or "I want to start a business making axle shafts on an 80 x 40 m plot". A few minutes later you have exact STEP geometry, a studio render, a turntable video and a page you can share. That is the idea behind Creative Studio.*
@@ -128,7 +128,7 @@ All the media in this post was produced by the app itself. Some milestones from 
 ![Everyday objects built from short prompts](images/result-everyday-objects.jpg)
 <!-- IMAGE: App output. Grid of 12 everyday objects (chair, table, sofa, bed, bookshelf, lamp, cup, bicycle, street lamp, house, tree, car). -->
 
-<!-- add image: ![Architecture and workflow infographic](images/architecture-infographic.png) -->
+![Architecture and workflow infographic](images/architecture-infographic.png)
 <!-- IMAGE: architecture-infographic.png — workflow-hero infographic: idea → plan → validate → build → render → share (prompt in infographic-prompts.md). -->
 
 ## Limitations and roadmap
